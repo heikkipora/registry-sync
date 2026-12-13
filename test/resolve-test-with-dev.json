@@ -1,18 +1,18 @@
 [
   {
-    "id": "@eslint-community/eslint-utils@4.9.1",
+    "id": "@eslint-community/eslint-utils@4.10.1",
     "name": "@eslint-community/eslint-utils",
-    "version": "4.9.1"
+    "version": "4.10.1"
   },
   {
-    "id": "@eslint-community/regexpp@4.12.2",
+    "id": "@eslint-community/regexpp@4.12.4",
     "name": "@eslint-community/regexpp",
-    "version": "4.12.2"
+    "version": "4.12.4"
   },
   {
-    "id": "@eslint/config-array@0.23.5",
+    "id": "@eslint/config-array@0.23.7",
     "name": "@eslint/config-array",
-    "version": "0.23.5"
+    "version": "0.23.7"
   },
   {
     "id": "@eslint/config-helpers@0.5.5",
@@ -60,6 +60,11 @@
     "version": "0.4.3"
   },
   {
+    "id": "@isaacs/nonrecursive-glob-match@1.1.0",
+    "name": "@isaacs/nonrecursive-glob-match",
+    "version": "1.1.0"
+  },
+  {
     "id": "@tanstack/query-core@5.90.20",
     "name": "@tanstack/query-core",
     "version": "5.90.20"
@@ -70,14 +75,9 @@
     "version": "5.90.20"
   },
   {
-    "id": "@types/esrecurse@4.3.1",
-    "name": "@types/esrecurse",
-    "version": "4.3.1"
-  },
-  {
-    "id": "@types/estree@1.0.9",
+    "id": "@types/estree@1.0.11",
     "name": "@types/estree",
-    "version": "1.0.9"
+    "version": "1.0.11"
   },
   {
     "id": "@types/json-schema@7.0.15",
@@ -95,9 +95,9 @@
     "version": "5.3.2"
   },
   {
-    "id": "acorn@8.16.0",
+    "id": "acorn@8.19.2",
     "name": "acorn",
-    "version": "8.16.0"
+    "version": "8.19.2"
   },
   {
     "id": "ajv@6.15.0",
@@ -115,14 +115,14 @@
     "version": "6.0.0"
   },
   {
-    "id": "brace-expansion@5.0.6",
+    "id": "brace-expansion@5.1.4",
     "name": "brace-expansion",
-    "version": "5.0.6"
+    "version": "5.1.4"
   },
   {
-    "id": "cross-spawn@7.0.6",
+    "id": "cross-spawn@7.1.2",
     "name": "cross-spawn",
-    "version": "7.0.6"
+    "version": "7.1.2"
   },
   {
     "id": "debug@4.4.3",
@@ -140,9 +140,9 @@
     "version": "4.0.0"
   },
   {
-    "id": "eslint-scope@9.1.2",
+    "id": "eslint-scope@9.1.3",
     "name": "eslint-scope",
-    "version": "9.1.2"
+    "version": "9.1.3"
   },
   {
     "id": "eslint-visitor-keys@3.4.3",
@@ -168,11 +168,6 @@
     "id": "esquery@1.7.0",
     "name": "esquery",
     "version": "1.7.0"
-  },
-  {
-    "id": "esrecurse@4.3.0",
-    "name": "esrecurse",
-    "version": "4.3.0"
   },
   {
     "id": "estraverse@5.3.0",
@@ -215,9 +210,9 @@
     "version": "4.0.1"
   },
   {
-    "id": "flatted@3.4.2",
+    "id": "flatted@3.6.1",
     "name": "flatted",
-    "version": "3.4.2"
+    "version": "3.6.1"
   },
   {
     "id": "glob-parent@6.0.2",
@@ -285,9 +280,14 @@
     "version": "4.18.1"
   },
   {
-    "id": "minimatch@10.2.5",
+    "id": "minimatch@10.2.6",
     "name": "minimatch",
-    "version": "10.2.5"
+    "version": "10.2.6"
+  },
+  {
+    "id": "minimatch@11.0.13",
+    "name": "minimatch",
+    "version": "11.0.13"
   },
   {
     "id": "ms@2.1.3",
@@ -300,9 +300,9 @@
     "version": "1.4.0"
   },
   {
-    "id": "node-addon-api@8.8.0",
+    "id": "node-addon-api@8.9.2",
     "name": "node-addon-api",
-    "version": "8.8.0"
+    "version": "8.9.2"
   },
   {
     "id": "node-fetch@2.6.7",
@@ -350,9 +350,9 @@
     "version": "2.3.1"
   },
   {
-    "id": "react@19.2.7",
+    "id": "react@19.3.1",
     "name": "react",
-    "version": "19.2.7"
+    "version": "19.3.1"
   },
   {
     "id": "shebang-command@2.0.0",
