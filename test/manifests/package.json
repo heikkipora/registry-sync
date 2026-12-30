@@ -11,6 +11,6 @@
     "node-fetch": "cjs"
   },
   "devDependencies": {
-    "eslint": "10.0.0"
+    "eslint": "10.17.0"
   }
 }
